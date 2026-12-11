@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yabez G – Computer Science and Business Systems (CSBS) undergraduate at Thiagarajar College of Engineering. Aspiring Software Developer portfolio featuring projects, skills, education, and contact.">
+  <meta name="keywords" content="Yabez G, CSBS, Thiagarajar College of Engineering, Software Developer Portfolio, Computer Science, Web Development, Machine Learning, IoT">
+  <meta name="author" content="Yabez G">
+  <meta property="og:title" content="Yabez G | Software Developer Portfolio &amp; Resume">
+  <meta property="og:description" content="CSBS undergraduate at Thiagarajar College of Engineering building practical software, ML, and IoT solutions.">
+  <meta property="og:type" content="website">
+  <title>Yabez G | CSBS Student &amp; Aspiring Software Developer</title>
+
+  <!-- Inline SVG Favicon with Initials YG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%233b82f6'/%3E%3Cstop offset='100%25' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23070b14'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' fill='%23f8fafc' font-family='Inter,Arial,sans-serif' font-size='26' font-weight='800'%3EYG%3C/text%3E%3C/svg%3E">
+
+  <!-- Inter Font + Bootstrap 5 CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <nav class="container nav-wrapper" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" aria-label="Yabez G Home">
+        <span class="brand-mark" aria-hidden="true">YG</span>
+        <span class="brand-wordmark">YABEZ<span class="brand-dot">.</span></span>
+      </a>
+
+      <div class="nav-mobile-actions">
+        <button
+          type="button"
+          id="themeToggleBtnMobile"
+          class="icon-btn d-lg-none"
+          aria-label="Toggle dark and light theme"
+          title="Toggle theme"
+        >
+          <span class="theme-icon-sun" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </span>
+          <span class="theme-icon-moon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </span>
+        </button>
+
+        <button
+          type="button"
+          id="navToggleBtn"
+          class="hamburger-btn d-lg-none"
+          aria-expanded="false"
+          aria-controls="navMenu"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link-item active">Home</a></li>
+          <li><a href="#about" class="nav-link-item">About</a></li>
+          <li><a href="#education" class="nav-link-item">Education</a></li>
+          <li><a href="#skills" class="nav-link-item">Skills</a></li>
+          <li><a href="#projects" class="nav-link-item">Projects</a></li>
+          <li><a href="#achievements" class="nav-link-item">Achievements</a></li>
+          <li><a href="#contact" class="nav-link-item">Contact</a></li>
+        </ul>
+
+        <div class="nav-cta-group">
+          <button
+            type="button"
+            id="themeToggleBtn"
+            class="icon-btn d-none d-lg-inline-flex"
+            aria-label="Toggle dark and light theme"
+            title="Toggle dark/light mode"
+          >
+            <span class="theme-icon-sun" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            </span>
+            <span class="theme-icon-moon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            </span>
+          </button>
+
+          <button type="button" id="downloadResumeBtn" class="btn-gradient btn-sm-nav">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Resume
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-blue" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-purple" aria-hidden="true"></div>
+
+      <div class="container position-relative">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <div class="hero-status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>CSBS Undergraduate &bull; Batch 2024–2028</span>
+            </div>
+
+            <h1 class="hero-title">
+              Hi, I'm <span class="text-gradient">Yabez G</span>
+            </h1>
+
+            <p class="hero-subtitle" data-editable="hero-subtitle">
+              Computer Science &amp; Business Systems Student | Aspiring Software Developer
+            </p>
+
+            <p class="hero-description" data-editable="hero-description">
+              I'm a CSBS undergraduate at Thiagarajar College of Engineering, passionate about software development, problem-solving, artificial intelligence, and building practical technology solutions.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn-gradient">
+                Explore My Projects
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <a href="#contact" class="btn-glass">Contact Me</a>
+            </div>
+
+            <!-- Social Links (Editable via Admin Panel or index.html) -->
+            <div class="hero-socials">
+              <span class="socials-label">Connect:</span>
+              <a
+                href="#contact"
+                class="social-icon-link placeholder-social"
+                data-social="github"
+                data-link-key="githubUrl"
+                data-placeholder-link="true"
+                data-placeholder-label="GitHub profile URL"
+                aria-label="GitHub Profile"
+                title="GitHub profile"
+              >
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+              </a>
+
+              <a
+                href="#contact"
+                class="social-icon-link placeholder-social"
+                data-social="linkedin"
+                data-link-key="linkedinUrl"
+                data-placeholder-link="true"
+                data-placeholder-label="LinkedIn profile URL"
+                aria-label="LinkedIn Profile"
+                title="LinkedIn profile"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93zM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37z"/></svg>
+              </a>
+
+              <a
+                href="mailto:yabez2006@gmail.com"
+                class="social-icon-link"
+                aria-label="Send email to yabez2006@gmail.com"
+                title="yabez2006@gmail.com"
+              >
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="hero-photo-stage">
+              <div class="hero-photo-ring" aria-hidden="true"></div>
+              <div class="hero-photo-card glass-card">
+                <img
+                  src="images/profile.jpg"
+                  alt="Portrait of Yabez G"
+                  class="hero-profile-img"
+                >
+                <div class="hero-code-chip">
+                  <span class="chip-dot" aria-hidden="true"></span>
+                  <span>Thiagarajar College of Engineering</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section id="about" class="section-block">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 / Introduction</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-7 reveal">
+            <div class="glass-card h-100 p-4 p-md-5 d-flex flex-column justify-content-center">
+              <p class="about-copy mb-0" data-editable="about-copy">
+                I'm Yabez G, a Computer Science and Business Systems undergraduate at Thiagarajar College of Engineering. I enjoy exploring programming, algorithms, web development, artificial intelligence and emerging technologies. I am interested in developing practical applications that solve real-world problems while continuously improving my technical knowledge.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-5 reveal">
+            <div class="row g-3 h-100">
+              <div class="col-sm-6">
+                <div class="glass-card info-mini-card h-100">
+                  <span class="info-mini-label">Degree</span>
+                  <strong class="info-mini-value" data-editable="about-degree">B.Tech CSBS</strong>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="glass-card info-mini-card h-100">
+                  <span class="info-mini-label">Batch</span>
+                  <strong class="info-mini-value" data-editable="about-batch">2024–2028</strong>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="glass-card info-mini-card h-100">
+                  <span class="info-mini-label">College</span>
+                  <strong class="info-mini-value" data-editable="about-college">Thiagarajar College of Engineering</strong>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="glass-card info-mini-card h-100">
+                  <span class="info-mini-label">Location</span>
+                  <strong class="info-mini-value" data-editable="about-location">Tamil Nadu, India</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION TIMELINE -->
+    <section id="education" class="section-block">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 / Academic Background</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="timeline-track">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-badge">2024–2028</span>
+                <span class="timeline-tag">Undergraduate</span>
+              </div>
+              <h3 class="timeline-title" data-editable="edu-1-title">Thiagarajar College of Engineering</h3>
+              <p class="timeline-subtitle mb-0" data-editable="edu-1-sub">B.Tech – Computer Science and Business Systems</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-badge">2023–2024</span>
+                <span class="timeline-tag">Score: 90%</span>
+              </div>
+              <h3 class="timeline-title" data-editable="edu-2-title">Mount Park Higher Secondary School, Thiyagadurgam</h3>
+              <p class="timeline-subtitle mb-0" data-editable="edu-2-sub">HSC – 90%</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-badge">2021–2022</span>
+                <span class="timeline-tag">Score: 89.8%</span>
+              </div>
+              <h3 class="timeline-title" data-editable="edu-3-title">Chanakya Matriculation Higher Secondary School, Tindivanam</h3>
+              <p class="timeline-subtitle mb-0" data-editable="edu-3-sub">SSLC – 89.8%</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TECHNICAL SKILLS (Editable via Admin Mode, No Fake Percentages) -->
+    <section id="skills" class="section-block">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 / Capabilities</span>
+          <h2 class="section-title">Technical Skills</h2>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <!-- Programming -->
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="glass-card skill-card h-100">
+              <div class="skill-card-head">
+                <div class="skill-icon-box" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                </div>
+                <h3 class="skill-card-title">Programming</h3>
+              </div>
+              <div class="skill-tags" data-editable-list="skills-programming">
+                <span class="skill-pill" data-editable="skill-prog-1">C</span>
+                <span class="skill-pill" data-editable="skill-prog-2">C++</span>
+                <span class="skill-pill" data-editable="skill-prog-3">Java</span>
+                <span class="skill-pill" data-editable="skill-prog-4">Python</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frontend -->
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="glass-card skill-card h-100">
+              <div class="skill-card-head">
+                <div class="skill-icon-box" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="14" x="3" y="4" rx="2"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="12" y1="18" x2="12" y2="20"/></svg>
+                </div>
+                <h3 class="skill-card-title">Frontend</h3>
+              </div>
+              <div class="skill-tags" data-editable-list="skills-frontend">
+                <span class="skill-pill" data-editable="skill-fe-1">HTML</span>
+                <span class="skill-pill" data-editable="skill-fe-2">CSS</span>
+                <span class="skill-pill" data-editable="skill-fe-3">JavaScript</span>
+                <span class="skill-pill" data-editable="skill-fe-4">Bootstrap</span>
+                <span class="skill-pill" data-editable="skill-fe-5">React</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Database -->
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="glass-card skill-card h-100">
+              <div class="skill-card-head">
+                <div class="skill-icon-box" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+                </div>
+                <h3 class="skill-card-title">Database</h3>
+              </div>
+              <div class="skill-tags" data-editable-list="skills-database">
+                <span class="skill-pill" data-editable="skill-db-1">MySQL</span>
+                <span class="skill-pill" data-editable="skill-db-2">PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="col-md-6 col-lg-5 reveal">
+            <div class="glass-card skill-card h-100">
+              <div class="skill-card-head">
+                <div class="skill-icon-box" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                </div>
+                <h3 class="skill-card-title">Tools</h3>
+              </div>
+              <div class="skill-tags" data-editable-list="skills-tools">
+                <span class="skill-pill" data-editable="skill-tool-1">Git</span>
+                <span class="skill-pill" data-editable="skill-tool-2">GitHub</span>
+                <span class="skill-pill" data-editable="skill-tool-3">VS Code</span>
+                <span class="skill-pill" data-editable="skill-tool-4">Arduino IDE</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Core Concepts -->
+          <div class="col-md-12 col-lg-7 reveal">
+            <div class="glass-card skill-card h-100">
+              <div class="skill-card-head">
+                <div class="skill-icon-box" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></svg>
+                </div>
+                <h3 class="skill-card-title">Core Concepts</h3>
+              </div>
+              <div class="skill-tags" data-editable-list="skills-core">
+                <span class="skill-pill" data-editable="skill-core-1">Data Structures and Algorithms</span>
+                <span class="skill-pill" data-editable="skill-core-2">Database Management Systems</span>
+                <span class="skill-pill" data-editable="skill-core-3">Operating Systems</span>
+                <span class="skill-pill" data-editable="skill-core-4">Computer Networks</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MY PROJECTS -->
+    <section id="projects" class="section-block">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 / Featured Work</span>
+          <h2 class="section-title">My Projects</h2>
+        </div>
+
+        <div class="row g-4">
+          <!-- Project 1 -->
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="glass-card project-card h-100">
+              <div class="project-image-wrap">
+                <img
+                  src="images/project1.jpg"
+                  alt="Soil Stress Monitoring System hardware prototype architecture illustration"
+                  class="project-image"
+                >
+              </div>
+              <div class="project-body">
+                <h3 class="project-title" data-editable="proj-1-title">Soil Stress Monitoring System</h3>
+                <p class="project-desc" data-editable="proj-1-desc">
+                  An Arduino-based soil monitoring prototype designed to indicate soil conditions and help determine land readiness for agricultural activities.
+                </p>
+                <div class="project-tech-list">
+                  <span class="tech-tag">Arduino</span>
+                  <span class="tech-tag">Embedded C</span>
+                  <span class="tech-tag">Soil Sensors</span>
+                </div>
+                <div class="project-links">
+                  <!-- EDITABLE PLACEHOLDER LINKS: Update via Admin Panel or index.html -->
+                  <a href="#projects" class="btn-glass btn-project" data-link-key="proj1Github" data-placeholder-link="true" data-placeholder-label="Soil Stress Monitoring GitHub URL">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+                    GitHub
+                  </a>
+                  <a href="#projects" class="btn-gradient btn-project" data-link-key="proj1Demo" data-placeholder-link="true" data-placeholder-label="Soil Stress Monitoring Live Demo URL">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    Live Demo
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="glass-card project-card h-100">
+              <div class="project-image-wrap">
+                <img
+                  src="images/project2.jpg"
+                  alt="AI-Driven Public Transport Tracking and ETA Prediction machine learning pipeline illustration"
+                  class="project-image"
+                >
+              </div>
+              <div class="project-body">
+                <h3 class="project-title" data-editable="proj-2-title">AI-Driven Public Transport Tracking and ETA Prediction</h3>
+                <p class="project-desc" data-editable="proj-2-desc">
+                  An intelligent transport prediction concept focused on estimating public transport arrival times for resource-constrained small cities in India.
+                </p>
+                <div class="project-tech-list">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Machine Learning</span>
+                  <span class="tech-tag">XGBoost</span>
+                  <span class="tech-tag">LightGBM</span>
+                </div>
+                <div class="project-links">
+                  <!-- EDITABLE PLACEHOLDER LINKS: Update via Admin Panel or index.html -->
+                  <a href="#projects" class="btn-glass btn-project" data-link-key="proj2Github" data-placeholder-link="true" data-placeholder-label="Public Transport ETA GitHub URL">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+                    GitHub
+                  </a>
+                  <a href="#projects" class="btn-gradient btn-project" data-link-key="proj2Demo" data-placeholder-link="true" data-placeholder-label="Public Transport ETA Live Demo URL">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    Live Demo
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="glass-card project-card h-100">
+              <div class="project-image-wrap">
+                <img
+                  src="images/project3.jpg"
+                  alt="Smart Price Comparison Application multi-store tracking illustration"
+                  class="project-image"
+                >
+              </div>
+              <div class="project-body">
+                <h3 class="project-title" data-editable="proj-3-title">Smart Price Comparison Application</h3>
+                <p class="project-desc" data-editable="proj-3-desc">
+                  A product price comparison application concept designed to compare prices across multiple e-commerce platforms and provide price tracking and alerts.
+                </p>
+                <div class="project-tech-list">
+                  <span class="tech-tag">React</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">APIs</span>
+                </div>
+                <div class="project-links">
+                  <!-- EDITABLE PLACEHOLDER LINKS: Update via Admin Panel or index.html -->
+                  <a href="#projects" class="btn-glass btn-project" data-link-key="proj3Github" data-placeholder-link="true" data-placeholder-label="Smart Price Comparison GitHub URL">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+                    GitHub
+                  </a>
+                  <a href="#projects" class="btn-gradient btn-project" data-link-key="proj3Demo" data-placeholder-link="true" data-placeholder-label="Smart Price Comparison Live Demo URL">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    Live Demo
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. AREAS OF INTEREST -->
+    <section id="interests" class="section-block">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">05 / Focus Areas</span>
+          <h2 class="section-title">Areas of Interest</h2>
+        </div>
+
+        <div class="row g-3 g-md-4 justify-content-center">
+          <div class="col-sm-6 col-lg-4 reveal">
+            <div class="glass-card interest-card h-100">
+              <div class="interest-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h3 class="interest-title">Software Development</h3>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 reveal">
+            <div class="glass-card interest-card h-100">
+              <div class="interest-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/><path d="M16 14H8a4 4 0 0 0-4 4v2h16v-2a4 4 0 0 0-4-4z"/><circle cx="12" cy="11" r="1"/></svg>
+              </div>
+              <h3 class="interest-title">Artificial Intelligence and Machine Learning</h3>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 reveal">
+            <div class="glass-card interest-card h-100">
+              <div class="interest-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <h3 class="interest-title">Web Development</h3>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 reveal">
+            <div class="glass-card interest-card h-100">
+              <div class="interest-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+              </div>
+              <h3 class="interest-title">Data Structures and Algorithms</h3>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 reveal">
+            <div class="glass-card interest-card h-100">
+              <div class="interest-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+              </div>
+              <h3 class="interest-title">Internet of Things</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ACHIEVEMENTS & CERTIFICATIONS (Editable Placeholder Section) -->
+    <section id="achievements" class="section-block">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">06 / Milestones</span>
+          <h2 class="section-title">Achievements &amp; Certifications</h2>
+          <p class="section-lead">
+            Dedicated space for verified coding milestones, certifications, workshops, academic honors, and extracurricular activities. Sign in via <strong>Admin Login</strong> in the footer to edit and display updates live.
+          </p>
+        </div>
+
+        <div class="row g-3 g-md-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="glass-card achievement-card h-100">
+              <span class="achievement-type">Coding Achievements</span>
+              <p class="achievement-text mb-0" data-editable="ach-coding">
+                [Add competitive programming profiles, contest ranks, or hackathon participation]
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="glass-card achievement-card h-100">
+              <span class="achievement-type">Technical Certifications</span>
+              <p class="achievement-text mb-0" data-editable="ach-certifications">
+                [Add verified course completions or technical certifications]
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="glass-card achievement-card h-100">
+              <span class="achievement-type">Workshops</span>
+              <p class="achievement-text mb-0" data-editable="ach-workshops">
+                [Add hands-on technical workshops, seminars, or bootcamps attended]
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 reveal">
+            <div class="glass-card achievement-card h-100">
+              <span class="achievement-type">Academic Achievements</span>
+              <p class="achievement-text mb-0" data-editable="ach-academic">
+                [Add semester honors, scholarships, or academic distinctions]
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 reveal">
+            <div class="glass-card achievement-card h-100">
+              <span class="achievement-type">Extracurricular Activities</span>
+              <p class="achievement-text mb-0" data-editable="ach-extracurricular">
+                [Add technical clubs, volunteering, leadership roles, or college events]
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT SECTION (Real EmailJS Delivery to yabez2006@gmail.com) -->
+    <section id="contact" class="section-block">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">07 / Get In Touch</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-lead">
+            Have a project idea, opportunity, or just want to connect? Feel free to send me a message.
+          </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-5 reveal">
+            <div class="glass-card contact-info-panel h-100 p-4">
+              <h3 class="contact-panel-title">Direct Details</h3>
+              <p class="contact-panel-sub">
+                Messages submitted through the form are routed via EmailJS directly to my Gmail inbox.
+              </p>
+
+              <div class="contact-detail-list">
+                <div class="contact-detail-item">
+                  <span class="detail-label">Email</span>
+                  <a href="mailto:yabez2006@gmail.com" class="detail-value detail-link">yabez2006@gmail.com</a>
+                </div>
+
+                <div class="contact-detail-item">
+                  <span class="detail-label">Location</span>
+                  <span class="detail-value">Cuddalore, Tamil Nadu, India</span>
+                </div>
+
+                <!-- EDITABLE PLACEHOLDERS FOR PHONE, LINKEDIN, GITHUB -->
+                <div class="contact-detail-item">
+                  <span class="detail-label">Phone (Editable Placeholder)</span>
+                  <span class="detail-value" data-editable="contact-phone">+91 XXXXX XXXXX</span>
+                </div>
+
+                <div class="contact-detail-item">
+                  <span class="detail-label">LinkedIn (Editable Placeholder)</span>
+                  <span class="detail-value" data-editable="contact-linkedin">linkedin.com/in/your-profile</span>
+                </div>
+
+                <div class="contact-detail-item">
+                  <span class="detail-label">GitHub (Editable Placeholder)</span>
+                  <span class="detail-value" data-editable="contact-github">github.com/your-username</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal">
+            <div class="glass-card p-4 p-md-5 h-100">
+              <form id="contactForm" class="contact-form" novalidate>
+                <!-- Hidden Honeypot Field for Basic Spam Protection -->
+                <div class="honeypot-field" aria-hidden="true">
+                  <label for="companyWebsite">Leave this field empty</label>
+                  <input type="text" id="companyWebsite" name="company_website" tabindex="-1" autocomplete="off">
+                </div>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="fullName" class="form-label">Full Name <span class="req-star">*</span></label>
+                    <input
+                      type="text"
+                      class="form-control custom-input"
+                      id="fullName"
+                      name="from_name"
+                      placeholder="Your full name"
+                      required
+                      minlength="2"
+                      autocomplete="name"
+                    >
+                    <div class="invalid-feedback">Please enter your full name.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="emailAddress" class="form-label">Email Address <span class="req-star">*</span></label>
+                    <input
+                      type="email"
+                      class="form-control custom-input"
+                      id="emailAddress"
+                      name="from_email"
+                      placeholder="you@example.com"
+                      required
+                      autocomplete="email"
+                    >
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="messageSubject" class="form-label">Subject <span class="req-star">*</span></label>
+                    <input
+                      type="text"
+                      class="form-control custom-input"
+                      id="messageSubject"
+                      name="subject"
+                      placeholder="Internship opportunity, collaboration, or inquiry"
+                      required
+                      minlength="3"
+                    >
+                    <div class="invalid-feedback">Please enter a subject.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="messageBody" class="form-label">Message <span class="req-star">*</span></label>
+                    <textarea
+                      class="form-control custom-input"
+                      id="messageBody"
+                      name="message"
+                      rows="5"
+                      placeholder="Write your message here..."
+                      required
+                      minlength="10"
+                    ></textarea>
+                    <div class="invalid-feedback">Please enter a message (at least 10 characters).</div>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" id="sendMessageBtn" class="btn-gradient w-100 justify-content-center py-3">
+                      <span class="btn-label">SEND MESSAGE</span>
+                      <span class="btn-spinner d-none" aria-hidden="true"></span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Live Delivery Status Feedback -->
+                <div id="formStatus" class="form-status d-none mt-3" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">YABEZ G</div>
+          <p class="footer-tagline mb-0">"Building, Learning and Exploring Technology."</p>
+        </div>
+
+        <ul class="footer-nav">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#contact" data-link-key="githubUrl" data-placeholder-link="true" data-placeholder-label="GitHub profile URL">GitHub</a></li>
+          <li><a href="#contact" data-link-key="linkedinUrl" data-placeholder-link="true" data-placeholder-label="LinkedIn profile URL">LinkedIn</a></li>
+          <li><a href="mailto:yabez2006@gmail.com">Email</a></li>
+          <li>
+            <button type="button" id="openAdminLoginBtn" class="footer-admin-btn">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span id="adminTriggerLabel">Admin Login</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 Yabez G. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Admin Control Bar (Visible Only When Logged In) -->
+  <aside id="adminBar" class="admin-bar d-none d-print-none" aria-label="Admin editing controls">
+    <div class="admin-bar-inner">
+      <div class="admin-bar-status">
+        <span class="admin-badge">Admin Active</span>
+        <span class="admin-status-text" id="adminSavedStatus">All changes display live</span>
+      </div>
+
+      <div class="admin-bar-actions">
+        <button type="button" id="toggleEditModeBtn" class="btn-glass btn-admin" aria-pressed="false">
+          Inline Edit: OFF
+        </button>
+        <button type="button" id="openAdminLinksBtn" class="btn-glass btn-admin">
+          Edit URLs &amp; Passcode
+        </button>
+        <button type="button" id="resetEditsBtn" class="btn-glass btn-admin btn-reset d-none">
+          Reset Defaults
+        </button>
+        <button type="button" id="adminLogoutBtn" class="btn-gradient btn-admin">
+          Logout
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Admin Login Modal -->
+  <div id="adminLoginModal" class="admin-modal-backdrop d-none d-print-none" role="dialog" aria-modal="true" aria-labelledby="adminLoginTitle">
+    <div class="glass-card admin-modal-card">
+      <div class="admin-modal-header">
+        <div>
+          <span class="section-kicker mb-1">Portfolio Administration</span>
+          <h2 id="adminLoginTitle" class="admin-modal-title">Admin Login</h2>
+        </div>
+        <button type="button" class="icon-btn" id="closeAdminLoginBtn" aria-label="Close login modal">&times;</button>
+      </div>
+
+      <p class="admin-modal-sub">
+        Sign in to edit portfolio details, skills, achievements, and project/social links and display updates immediately.
+      </p>
+
+      <form id="adminLoginForm" novalidate>
+        <div class="mb-3">
+          <label for="adminUsername" class="form-label">Username</label>
+          <input type="text" id="adminUsername" class="form-control custom-input" placeholder="admin" required autocomplete="username">
+        </div>
+
+        <div class="mb-3">
+          <label for="adminPasscode" class="form-label">Passcode</label>
+          <div class="passcode-input-wrap">
+            <input type="password" id="adminPasscode" class="form-control custom-input" placeholder="Enter admin passcode" required autocomplete="current-password">
+            <button type="button" id="togglePasscodeVisibility" class="passcode-eye-btn" aria-label="Show or hide passcode">Show</button>
+          </div>
+        </div>
+
+        <div id="adminLoginError" class="form-status error d-none mb-3" role="alert"></div>
+
+        <button type="submit" class="btn-gradient w-100 justify-content-center">
+          Sign In to Edit
+        </button>
+      </form>
+
+      <div class="admin-login-note mt-3">
+        Starter login: <code>admin</code> / <code>yabez2026</code> (change passcode after signing in; edits are saved in browser storage).
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Links & Security Settings Modal -->
+  <div id="adminLinksModal" class="admin-modal-backdrop d-none d-print-none" role="dialog" aria-modal="true" aria-labelledby="adminLinksTitle">
+    <div class="glass-card admin-modal-card admin-modal-wide">
+      <div class="admin-modal-header">
+        <div>
+          <span class="section-kicker mb-1">Admin Panel</span>
+          <h2 id="adminLinksTitle" class="admin-modal-title">Manage URLs &amp; Passcode</h2>
+        </div>
+        <button type="button" class="icon-btn" id="closeAdminLinksBtn" aria-label="Close links modal">&times;</button>
+      </div>
+
+      <form id="adminLinksForm">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label for="inputGithubUrl" class="form-label">GitHub Profile URL</label>
+            <input type="url" id="inputGithubUrl" class="form-control custom-input" placeholder="https://github.com/username">
+          </div>
+          <div class="col-md-6">
+            <label for="inputLinkedinUrl" class="form-label">LinkedIn Profile URL</label>
+            <input type="url" id="inputLinkedinUrl" class="form-control custom-input" placeholder="https://linkedin.com/in/username">
+          </div>
+
+          <div class="col-md-6">
+            <label for="inputProj1Github" class="form-label">Soil Monitoring – GitHub URL</label>
+            <input type="url" id="inputProj1Github" class="form-control custom-input" placeholder="https://github.com/...">
+          </div>
+          <div class="col-md-6">
+            <label for="inputProj1Demo" class="form-label">Soil Monitoring – Live Demo URL</label>
+            <input type="url" id="inputProj1Demo" class="form-control custom-input" placeholder="https://...">
+          </div>
+
+          <div class="col-md-6">
+            <label for="inputProj2Github" class="form-label">Transport ETA – GitHub URL</label>
+            <input type="url" id="inputProj2Github" class="form-control custom-input" placeholder="https://github.com/...">
+          </div>
+          <div class="col-md-6">
+            <label for="inputProj2Demo" class="form-label">Transport ETA – Live Demo URL</label>
+            <input type="url" id="inputProj2Demo" class="form-control custom-input" placeholder="https://...">
+          </div>
+
+          <div class="col-md-6">
+            <label for="inputProj3Github" class="form-label">Price Comparison – GitHub URL</label>
+            <input type="url" id="inputProj3Github" class="form-control custom-input" placeholder="https://github.com/...">
+          </div>
+          <div class="col-md-6">
+            <label for="inputProj3Demo" class="form-label">Price Comparison – Live Demo URL</label>
+            <input type="url" id="inputProj3Demo" class="form-control custom-input" placeholder="https://...">
+          </div>
+
+          <div class="col-12">
+            <hr class="admin-divider">
+            <label for="inputNewPasscode" class="form-label">Change Admin Passcode (optional, min 6 characters)</label>
+            <input type="password" id="inputNewPasscode" class="form-control custom-input" placeholder="Leave blank to keep current passcode" minlength="6">
+          </div>
+
+          <div class="col-12 d-flex justify-content-end gap-2 mt-2">
+            <button type="button" id="cancelAdminLinksBtn" class="btn-glass btn-admin">Cancel</button>
+            <button type="submit" class="btn-gradient btn-admin">Save &amp; Display Changes</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Back-to-Top Floating Button -->
+  <button type="button" id="backToTopBtn" class="back-to-top d-print-none" aria-label="Back to top" title="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- Toast Notification for Placeholder Links / Edits -->
+  <div id="portfolioToast" class="portfolio-toast d-print-none" role="status" aria-live="polite"></div>
+
+  <!-- EmailJS Browser SDK v4 -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
